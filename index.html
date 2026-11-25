@@ -9,7 +9,6 @@
     <title>Mi Proyecto Final UDI II</title>
     <!-- Link hacia el archivo de estilo CSS -->
     <link rel="stylesheet" href="CSS/Esqueleto_Pintura.css" />
-    <!-- Iconografía por CDN: sin internet el sitio funciona igual, solo se pierden los iconos. -->
     <!-- Devicon 2.16.0 (cdnjs) - 20 iconos distintos, 40 usos.
          Su Función es que son los logos de lenguajes, herramientas y sistemas.
          Dónde los coloque es en la lista de Tecnologías y tarjetas de Proyectos.
@@ -50,7 +49,7 @@
          experiencia, aspiraciones, empresa-aplicada, contactame. -->
     <!-- header: barra de navegación  --------------------------------------------------------------------------------------------------------------------->
     <header>
-      <!-- BLOQUE 2 -->
+      <!-- BLOQUE 2: región header (abarca las 3 regiones; cierra con </header>, </main> y </footer>) -->
       <!-- Menú: ul porque el orden no cambia el significado; cada li apunta
            a un id del mismo documento. Los dos últimos son externos: target="_blank" con
            rel="noopener" para que la página abierta no acceda a esta. -->
@@ -94,7 +93,7 @@
            y los h3 quedan adentro de la sección que les corresponde. -->
     <!-- main ----------------------------------------------------------------------------------------------------------------------------------------->
     <main>
-      <!-- BLOQUE 2 -->
+      <!-- BLOQUE 2: región main -->
       <!-- Hero: primera plana ------------------------------------------------------------------------------------------------------------------------>
       <section class="hero" id="inicio">
         <!-- INICIO BLOQUE 4 -->
@@ -608,6 +607,7 @@
 
       <!-- Empresas y Puestos a los que Aspiro ----------------------------------------------------------------------------------------------------->
       <section id="aspiraciones">
+        <!-- INICIO BLOQUE 5 -->
         <!-- Aspiraciones: el tbody está vacío a propósito, las filas las crea el JS. Los th llevan scope="col" y los dos primeros tienen
              id para que el script cambie su texto y su flecha de orden.
              El form no tiene action: el submit se frena con preventDefault. Los p vacíos (el resumen y el error) también los llena el script. -->
@@ -632,7 +632,7 @@
         </form>
         <p id="error-aspiracion"></p>
 
-        <!-- INICIO BLOQUE 5 -->
+        <!-- Tablas  -->
         <table>
           <thead>
             <tr>
@@ -642,6 +642,7 @@
             </tr>
           </thead>
           <tbody id="cuerpo-aspiraciones"></tbody>
+          <!-- El JS llena el tbody -->
         </table>
 
         <button id="restaurar-aspiraciones" type="button">
@@ -682,6 +683,7 @@
 
         <div class="caja-responsabilidades">
           <h3>Por qué mi perfil encaja con este rol</h3>
+          <!-- Tablas  -->
           <table>
             <thead>
               <tr>
@@ -823,7 +825,7 @@
     </main>
 
     <footer>
-      <!-- BLOQUE 2 -->
+      <!-- BLOQUE 2: región footer -->
       <!-- Contacto + formulario ---------------------------------------------------------------------------------------------------------------------------------->
       <section id="contactame">
         <!-- Contacto: el contacto va en footer porque es información de cierre-. address agrupa correo y

@@ -31,20 +31,16 @@
 /* FIN BLOQUE 1 */
 
 /* =========================================================
-   2. BASE (todo el sitio)
+   2. BASE (toda la pagina) INICIO BLOQUE 2
    ========================================================= */
-/* INICIO BLOQUE 2 */   
 
-
-* {
-  box-sizing: border-box; /* el width incluye padding y borde: el tamaño es predecible (clase 7) */
+* { /* Para todos los elementos de la página */
+  box-sizing: border-box; /* el width incluye padding y borde */
 }
 
 html {
   scroll-padding-top: 70px; /* al saltar a un #id deja 70px libres arriba para que el menú fijo no tape el título */
 }
-
-/* FIN BLOQUE 2 */   
 
 body {
   margin: 0;
@@ -118,8 +114,10 @@ textarea {
   font-size: 1rem;
 }
 
+/* FIN BLOQUE 2 */
+
 /* =========================================================
-   3. HEADER Y MENÚ
+   3. HEADER Y MENÚ - INICIO BLOQUE 3
    ========================================================= */
 header {
   position: sticky; /* queda pegado arriba al hacer scroll */
@@ -170,13 +168,15 @@ nav a:hover {
   text-decoration: underline;
 }
 
+/* FIN BLOQUE 3 */
+
 /* =========================================================
-   PRIMERA PLANA (hero)
+   PRIMERA PLANA (hero) - INICIO BLOQUE 3B
    ========================================================= */
 /* Mobile first: foto arriba, texto abajo.
    El degradado va encima de la foto y se oscurece de izquierda a derecha,
    así el texto del hero se lee sin depender de lo que muestre la imagen */
-.hero { /* BLOQUE 3 */
+.hero { /* BLOQUE 3B */
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -236,12 +236,12 @@ nav a:hover {
 
 /* Pantalla mediana en adelante: foto a la izquierda, mensaje a la derecha.
    justify-content: center centra el conjunto en la pantalla y el padding
-   vertical más alto le da más aire arriba y abajo. */
+   vertical más alto le da más espacio arriba y abajo. */
 @media (min-width: 700px) {
   .hero {
     flex-direction: row;
     justify-content: center;
-    gap: 32px;
+    gap: 96px;
     padding: 48px 5vw;
   }
 
@@ -250,16 +250,12 @@ nav a:hover {
     gap: 8px 24px;
     font-size: 1rem;
   }
-
-  /* Corre la foto un poco hacia la izquierda y la separa del texto.
-     El margen va acá adentro para que en el celular no se aplique. */
-  .hero > img {
-    margin-right: 64px;
-  }
 }
 
+/* FIN BLOQUE 3B */
+
 /* =========================================================
-   4. MAIN Y CAJAS GRANDES (secciones)
+   4. MAIN Y CAJAS GRANDES (secciones) - INICIO BLOQUE 4
    ========================================================= */
 main {
   padding: 0;
@@ -287,8 +283,10 @@ footer section {
   margin: 0 auto;
 }
 
+/* FIN BLOQUE 4 */
+
 /* =========================================================
-   5. CAJAS CHICAS (todas comparten el mismo estilo)
+   5. CAJAS CHICAS (todas comparten el mismo estilo) - INICIO BLOQUE 5
    ========================================================= */
 .caja-Idiomas,
 .caja-proyectos,
@@ -326,8 +324,10 @@ footer section {
   font-size: 1.5rem;
 }
 
+/* FIN BLOQUE 5 */
+
 /* =========================================================
-   6. GRILLAS (mobile first: 1 columna)
+   6. GRILLAS (mobile first: 1 columna) - INICIO BLOQUE 6
    ========================================================= */
 /* Tecnologías: una fila por categoría, sin tarjetas */
 .tecnologias-grid {
@@ -355,7 +355,7 @@ footer section {
    700 = tablet (las grillas pasan a 2 columnas), 
    900 = el contacto pasa a 2 columnas, 
    1000 = pantalla ancha (3 columnas en cursos y puesto). 
-   Se eligen por el contenido, no por el aparato */
+   Se eligen por el contenido, no por el dispositivo */
 /* Pantalla mediana - Tablet */
 @media (min-width: 700px) {
   .grid-cajas-proyectos,
@@ -394,8 +394,10 @@ footer section {
   }
 }
 
+/* FIN BLOQUE 6 */
+
 /* =========================================================
-   7. TECNOLOGÍAS (iconos)
+   7. TECNOLOGÍAS (iconos) - INICIO BLOQUE 7
    ========================================================= */
 /* Cada categoría es una fila: título a la izquierda, tecnologías al lado */
 .categoria-tech {
@@ -447,8 +449,10 @@ footer section {
   }
 }
 
+/* FIN BLOQUE 7 */
+
 /* =========================================================
-   8. PROYECTOS Y CURSOS (imagen de vista previa)
+   8. PROYECTOS Y CURSOS (imagen de vista previa) - INICIO BLOQUE 8
    ========================================================= */
 /* Icono de GitHub a la derecha del título del proyecto */
 .caja-proyectos h3 {
@@ -527,8 +531,10 @@ footer section {
   width: 24px;
   height: auto;
 }
+/* FIN BLOQUE 8 */
+
 /* =========================================================
-   9. PUESTO (listas alineadas a la izquierda)
+   9. PUESTO (listas alineadas a la izquierda) - INICIO BLOQUE 9
    ========================================================= */
 .caja-responsabilidades ul,
 .caja-requisitos ul {
@@ -541,8 +547,10 @@ footer section {
   text-align: left;
 }
 
+/* FIN BLOQUE 9 */
+
 /* =========================================================
-   10. EMPRESA Y TABLA
+   10. EMPRESA Y TABLA - INICIO BLOQUE 10
    ========================================================= */
 /* Mobile first: logo arriba y texto abajo; en pantalla mediana, en fila */
 .empresa-info {
@@ -598,8 +606,10 @@ th {
   color: var(--acento-hover);
 }
 
+/* FIN BLOQUE 10 */
+
 /* =========================================================
-   11. BOTONES (violeta, redondeados)
+   11. BOTONES (violeta, redondeados) - INICIO BLOQUE 11
    ========================================================= */
 .btn-cta,
 button {
@@ -629,8 +639,10 @@ button:hover {
   justify-content: center;
 }
 
+/* FIN BLOQUE 11 */
+
 /* =========================================================
-   12. FOOTER (1 Caja)
+   12. FOOTER (1 Caja) - INICIO BLOQUE 12
    ========================================================= */
 footer {
   padding: 16px;
@@ -661,8 +673,10 @@ footer h2 {
   margin-bottom: 8px;
 }
 
+/* FIN BLOQUE 12 */
+
 /* =========================================================
-   13. FORMULARIO DE CONTACTO
+   13. FORMULARIO DE CONTACTO - INICIO BLOQUE 13
    ========================================================= */
 /* Una columna en el celular, dos en pantalla ancha.
    max-width evita que la sección se estire por toda la pantalla. */
@@ -734,8 +748,10 @@ footer h2 {
   color: var(--peligro);
 }
 
+/* FIN BLOQUE 13 */
+
 /* =========================================================
-   14. ASPIRACIONES (buscador, alta y acciones)
+   14. ASPIRACIONES (buscador, alta y acciones) - INICIO BLOQUE 14
    ========================================================= */
 /* Imagen de fondo que presenta la sección (horizontal, recortada al centro).
    La primera capa es un negro al 75% encima de la foto: la oscurece para que
@@ -779,3 +795,5 @@ footer h2 {
 #restaurar-aspiraciones {
   margin-top: 16px;
 }
+
+/* FIN BLOQUE 14 */

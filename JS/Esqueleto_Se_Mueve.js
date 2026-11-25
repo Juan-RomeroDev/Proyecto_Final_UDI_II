@@ -1,5 +1,5 @@
 /* =========================================================
-   1. Tabla de Empresas y Puestos de Trabajo (Aspiraciones)
+   1. Tabla de Empresas y Puestos de Trabajo (Aspiraciones) - INICIO BLOQUE 1
    ========================================================= */
 // Datos de ejemplo: se usan la primera vez y al tocar "Restaurar lista".
 const aspiracionesIniciales = [
@@ -271,8 +271,10 @@ cargarOrden();
 cargarAspiraciones();
 dibujarAspiraciones();
 
+/* FIN BLOQUE 1 */
+
 /* =========================================================
-   2. Validacion del Formulario de Contacto
+   2. Validacion del Formulario de Contacto - INICIO BLOQUE 2
    ========================================================= */
 // Los elementos del formulario, buscados una sola vez.
 const formulario = document.getElementById("form-contacto");
@@ -361,3 +363,5 @@ nombre.addEventListener("input", () => {
 mensaje.addEventListener("input", () => {
   limpiarError(mensaje, errorMensaje);
 });
+
+/* FIN BLOQUE 2 */
