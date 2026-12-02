@@ -25,7 +25,7 @@
   --peligro: #c42e4a;
 
   /* Tipografía */
-  --fuente: "verdana", verdana, sans-serif; /* fuente única, con respaldo sans-serif */
+  --fuente: "verdana", verdana, sans-serif; 
 }
 
 /* FIN BLOQUE 1 */
@@ -34,74 +34,70 @@
    2. BASE (toda la pagina) INICIO BLOQUE 2
    ========================================================= */
 
-* { /* Para todos los elementos de la página */
-  box-sizing: border-box; /* el width incluye padding y borde */
+* { 
+  box-sizing: border-box; 
 }
 
 html {
-  scroll-padding-top: 70px; /* al saltar a un #id deja 70px libres arriba para que el menú fijo no tape el título */
+  scroll-padding-top: 70px; 
 }
 
 body {
   margin: 0;
-  font-family: var(--fuente); /* aplica la fuente de la paleta - Antes puesto en root */
+  font-family: var(--fuente); 
   background-color: var(--fondo-principal);
   color: var(--texto-principal);
-  line-height: 1.6; /* interlineado: 1.6 veces el tamaño de la letra */
-  text-align: center; /* centra el texto por defecto */
+  line-height: 1.6; 
+  text-align: center; 
 }
 
-/* Alterna el fondo de las secciones: se llama "claro" porque es más claro
-   que el negro del body, no porque sea un color claro */
 .fondo-claro {
   background-color: var(--superficie-clara);
   background-image: linear-gradient(
-    /* dirección: de arriba hacia abajo */ 180deg,
-    /* arranca violeta */ #292247 0%,
-    /* se oscurece al 60% */ #100e1c 60%,
-    /* termina negro */ #000000 100%
+    180deg,
+     #292247 0%,
+     #100e1c 60%,
+     #000000 100%
   );
 }
 
 h1 {
-  font-size: clamp(28px, 6vw, 48px); /* mínimo 28px, crece con el ancho de pantalla, máximo 48px (clase 11) */
-  margin-bottom: 12px; /* espacio debajo del título */
+  font-size: clamp(28px, 6vw, 48px); 
+  margin-bottom: 12px; 
 }
 
 h2 {
-  font-size: 1.75rem; /* rem = tamaño raíz (16px) x 1.75 = 28px */
+  font-size: 1.75rem; 
   margin-bottom: 16px; 
-  text-align: center; /* centrar Texto */
+  text-align: center; 
 }
 
 h3 {
-  font-size: 1.25rem; /* 16px x 1.25 = 20px */
-  margin-bottom: 12px; /* espacio debajo */
+  font-size: 1.25rem; 
+  margin-bottom: 12px; 
 }
 
 p {
-  line-height: 1.7; /* interlineado un poco más abierto para leer párrafos */
+  line-height: 1.7; 
   color: var(--texto-principal);
   font-family: var(--fuente);
 }
 
 a {
-  color: var(--acento-hover); /* enlaces en violeta claro */
+  color: var(--acento-hover); 
   font-family: var(--fuente);
 }
 
 a:hover {
-  color: var(--texto-principal); /* al pasar el mouse el enlace pasa a gris claro */
+  color: var(--texto-principal); 
   font-family: var(--fuente);
 }
 
 img {
-  max-width: 100%; /* la imagen nunca se pasa del ancho de su caja */
-  height: auto; /* mantiene la proporción al achicarse */
+  max-width: 100%; 
+  height: auto; 
 }
 
-/* Todos los campos del sitio (contacto y aspiraciones) se ven igual: se
-   define una sola vez acá en vez de repetir la misma regla en cada sección */
 input,
 textarea {
   width: 100%;
@@ -120,10 +116,10 @@ textarea {
    3. HEADER Y MENÚ - INICIO BLOQUE 3
    ========================================================= */
 header {
-  position: sticky; /* queda pegado arriba al hacer scroll */
-  top: 0; /* se pega a 0px del borde superior de la pantalla */
-  z-index: 10; /* se dibuja por encima del contenido que pasa por debajo */
-  padding: 4px 16px; /* 4px arriba/abajo, 16px a los costados */
+  position: sticky; 
+  top: 0; 
+  z-index: 10; 
+  padding: 4px 16px; 
   background-color: var(--fondo-principal);
 }
 
@@ -132,21 +128,18 @@ nav {
   background-color: var(--fondo-principal);
 }
 
-/* Foto de cara (usar una imagen cuadrada para que el círculo salga perfecto) */
+/* Foto de cara */
 #inicio img {
   width: 180px;
   border-radius: 50%;
   border: 3px solid var(--borde);
 }
 
-/* Menú: lista en fila (li con display flex saca la viñeta).
-   Mobile first: en el celular usa letra chica y menos separación para
-   que ocupe menos alto; en pantalla ancha se agranda en la media query. */
 nav ul { /* BLOQUE 3 */
   padding: 0;
   margin: 0;
   display: flex;
-  flex-wrap: wrap; /* fkex-wrap: wrap */
+  flex-wrap: wrap;
   justify-content: center;
   gap: 4px 12px;
   font-size: 0.75rem;
@@ -173,9 +166,6 @@ nav a:hover {
 /* =========================================================
    PRIMERA PLANA (hero) - INICIO BLOQUE 3B
    ========================================================= */
-/* Mobile first: foto arriba, texto abajo.
-   El degradado va encima de la foto y se oscurece de izquierda a derecha,
-   así el texto del hero se lee sin depender de lo que muestre la imagen */
 .hero { /* BLOQUE 3B */
   display: flex;
   flex-direction: column;
@@ -219,7 +209,7 @@ nav a:hover {
   margin-top: 24px;
 }
 
-/* Botón secundario: solo borde */
+
 .btn-secundario {
   padding: 10px 24px;
   border: 1px solid var(--texto-principal);
@@ -234,9 +224,6 @@ nav a:hover {
   color: var(--acento-hover);
 }
 
-/* Pantalla mediana en adelante: foto a la izquierda, mensaje a la derecha.
-   justify-content: center centra el conjunto en la pantalla y el padding
-   vertical más alto le da más espacio arriba y abajo. */
 @media (min-width: 700px) {
   .hero {
     flex-direction: row;
@@ -245,7 +232,6 @@ nav a:hover {
     padding: 48px 5vw;
   }
 
-  /* En pantalla ancha el menú recupera su tamaño y separación */
   nav ul {
     gap: 8px 24px;
     font-size: 1rem;
@@ -261,14 +247,14 @@ main {
   padding: 0;
 }
 
-/* Franja de ancho completo */
+
 main section {
   padding: 48px 5vw;
   background-color: var(--superficie);
   border-bottom: 2px solid var(--borde);
 }
 
-/* Cajas del footer (siguen como antes) */
+/* Cajas footer  */
 footer section {
   margin: 0;
   padding: 16px 24px;
@@ -276,8 +262,7 @@ footer section {
   border-radius: var(--radio);
 }
 
-/* Sobre mí: el texto se limita para que el bloque quede centrado
-   igual que las demás cajas, en vez de estirarse de lado a lado */
+
 .caja-sobre-mi {
   max-width: 1400px;
   margin: 0 auto;
@@ -296,7 +281,6 @@ footer section {
 .caja-requisitos,
 .caja-perfil_ideal {
   background-color: var(--superficie-caja);
-  /* Degradado: la tarjeta arranca violeta arriba y se apaga hacia el negro */
   background-image: linear-gradient(
     160deg,
     #2a2049 0%,
@@ -329,7 +313,7 @@ footer section {
 /* =========================================================
    6. GRILLAS (mobile first: 1 columna) - INICIO BLOQUE 6
    ========================================================= */
-/* Tecnologías: una fila por categoría, sin tarjetas */
+
 .tecnologias-grid {
   display: flex;
   flex-direction: column;
@@ -351,12 +335,6 @@ footer section {
   margin-top: 24px;
 }
 
-/* Tres cortes en todo el sitio: 
-   700 = tablet (las grillas pasan a 2 columnas), 
-   900 = el contacto pasa a 2 columnas, 
-   1000 = pantalla ancha (3 columnas en cursos y puesto). 
-   Se eligen por el contenido, no por el dispositivo */
-/* Pantalla mediana - Tablet */
 @media (min-width: 700px) {
   .grid-cajas-proyectos,
   .grid-cajas-cursos,
@@ -364,8 +342,6 @@ footer section {
     grid-template-columns: 1fr 1fr;
   }
 
-  /* Ocupa las dos columnas, pero se limita al ancho de una sola tarjeta y queda centrada.
-     El padding lateral extra compensa los 16px de más que le da el gap, así su contenido mide igual que el de las otras tarjetas. */
   .caja-proyectos-centrada {
     grid-column: span 2;
     max-width: 50%;
@@ -382,7 +358,6 @@ footer section {
   }
 }
 
-/* Pantalla ancha (proyectos se queda en 2 columnas) */
 @media (min-width: 1000px) {
   .grid-cajas-cursos,
   .grid-cajas-Puesto-Responsabilidades {
@@ -399,7 +374,7 @@ footer section {
 /* =========================================================
    7. TECNOLOGÍAS (iconos) - INICIO BLOQUE 7
    ========================================================= */
-/* Cada categoría es una fila: título a la izquierda, tecnologías al lado */
+
 .categoria-tech {
   display: flex;
   flex-direction: column;
@@ -430,7 +405,7 @@ footer section {
   font-size: 1.5rem;
 }
 
-/* Pantalla ancha: el título ocupa una columna fija y los ítems van en línea */
+
 @media (min-width: 1000px) {
   .categoria-tech {
     display: grid;
@@ -454,7 +429,6 @@ footer section {
 /* =========================================================
    8. PROYECTOS Y CURSOS (imagen de vista previa) - INICIO BLOQUE 8
    ========================================================= */
-/* Icono de GitHub a la derecha del título del proyecto */
 .caja-proyectos h3 {
   display: flex;
   align-items: flex-start;
@@ -462,7 +436,6 @@ footer section {
   gap: 8px;
 }
 
-/* El icono es solo decorativo: no es un enlace */
 .caja-proyectos .icono-github {
   font-size: 1.75rem;
   color: var(--texto-secundario);
@@ -472,13 +445,10 @@ footer section {
   margin: 0 0 16px;
 }
 
-/* La captura de la tarjeta centrada usa el ancho de la caja, igual que
-   las otras tarjetas de proyectos */
 .caja-proyectos-centrada figure img {
   max-width: 100%;
 }
 
-/* Cursos: los logos van en fila y bajan si no entran */
 .caja-cursos figure {
   display: flex;
   flex-wrap: wrap;
@@ -492,28 +462,28 @@ footer section {
   width: 70px;
 }
 
-/* Solo los logos del Workshop llevan esquinas redondeadas para que queden mas lindos */
+
 .caja-cursos .Logo-Workshop {
   border-radius: 12px;
 }
 
-/* La captura del escritorio de Kali necesita más ancho que un logo: a 160px se alcanzan a distinguir el escritorio y las ventanas */
+
 .caja-cursos .Logo-Kali {
   width: 160px;
 }
 
-/* Logos de las herramientas (Hydra, Nmap): misma altura para que la fila quede pareja, con el ancho que pida cada archivo */
+
 .caja-cursos .Logo-Herramienta {
   height: 50px;
   width: auto;
 }
 
-/* Capturas de programas (Ghost / GParted): más grandes que un logo */
+
 .caja-cursos .Captura-Curso {
   width: 140px;
 }
 
-/* Fila de iconos de tecnologías al pie de una tarjeta */
+
 .iconos-tech {
   display: flex;
   flex-wrap: wrap;
@@ -526,7 +496,7 @@ footer section {
   color: var(--texto-secundario);
 }
 
-/* Lovable es un SVG descargado, no una fuente, le fije el ancho para que quede a la altura del resto de los iconos */
+
 .iconos-tech .icono-lovable {
   width: 24px;
   height: auto;
@@ -552,7 +522,7 @@ footer section {
 /* =========================================================
    10. EMPRESA Y TABLA - INICIO BLOQUE 10
    ========================================================= */
-/* Mobile first: logo arriba y texto abajo; en pantalla mediana, en fila */
+
 .empresa-info {
   display: flex;
   flex-direction: column;
@@ -583,14 +553,11 @@ footer section {
 
 table {
   width: 100%;
-  /* Sin esto cada celda dibuja su propio borde y quedan líneas dobles
-     entre una y otra */
   border-collapse: collapse;
 }
 
 th,
 td {
-  /* Mobile first: celdas más ajustadas para que la tabla entre en el ancho del celular; en pantalla ancha vuelven a 12px */
   padding: 8px 6px;
   border-bottom: 1px solid var(--borde);
 }
@@ -617,8 +584,6 @@ button {
   background-color: var(--acento);
   color: var(--texto-principal);
   border: none;
-  /* Más grande que la mitad del alto: el navegador lo achica solo y las
-     esquinas quedan redondeadas al máximo (forma de píldora) */
   border-radius: 999px;
   font-family: var(--fuente);
   font-size: 1rem;
@@ -633,7 +598,6 @@ button:hover {
   color: var(--texto-principal);
 }
 
-/* Contenedor del botón "Descargar CV" (lo centra) */
 .caja-btn-cv {
   display: flex;
   justify-content: center;
@@ -653,17 +617,14 @@ footer {
 address {
   text-align: center;
   line-height: 2;
-  /* address viene en cursiva por defecto; acá va normal porque es un dato
-     de contacto y no una cita */
   font-style: normal;
 }
 
-/* Los párrafos del address no llevan margen propio: la separación la da el line-height, así correo y teléfono no quedan muy lejos */
 address p {
   margin: 0;
 }
 
-/* Títulos más pegados al contenido dentro del footer */
+
 footer h2 {
   margin-top: 8px;
   margin-bottom: 8px;
@@ -678,8 +639,6 @@ footer h2 {
 /* =========================================================
    13. FORMULARIO DE CONTACTO - INICIO BLOQUE 13
    ========================================================= */
-/* Una columna en el celular, dos en pantalla ancha.
-   max-width evita que la sección se estire por toda la pantalla. */
 .contacto-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -692,7 +651,7 @@ footer h2 {
   text-align: left;
 }
 
-/*  900 = el contacto pasa a 2 columnas */
+
 @media (min-width: 900px) {
   .contacto-grid {
     grid-template-columns: 1fr 1fr;
@@ -708,7 +667,6 @@ footer h2 {
   text-align: left;
   padding: 24px;
   background-color: var(--superficie-caja);
-  /* Mismo degradado que las tarjetas, para que no quede plana */
   background-image: linear-gradient(
     160deg,
     #2a2049 0%,
@@ -732,12 +690,11 @@ footer h2 {
   margin: 8px auto 0;
 }
 
-/* Mensaje de éxito (lo escribe el JS cuando todo valida) */
+
 #resultado-form {
   color: var(--acento-hover);
 }
 
-/* Errores (los activa el JS con la clase "error") */
 #form-contacto .error {
   border: 2px solid var(--peligro);
 }
@@ -753,9 +710,6 @@ footer h2 {
 /* =========================================================
    14. ASPIRACIONES (buscador, alta y acciones) - INICIO BLOQUE 14
    ========================================================= */
-/* Imagen de fondo que presenta la sección (horizontal, recortada al centro).
-   La primera capa es un negro al 75% encima de la foto: la oscurece para que
-   el texto se lea sobre cualquier parte de la imagen */
 #aspiraciones {
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
@@ -772,7 +726,7 @@ footer h2 {
   margin-bottom: 8px;
 }
 
-/* Los labels de esta sección van alineados con el borde izquierdo del campo y separados del campo anterior */
+
 .controles-aspiraciones label,
 #form-aspiracion label {
   text-align: left;
@@ -791,7 +745,6 @@ footer h2 {
   cursor: pointer;
 }
 
-/* Botón para volver a los puestos de ejemplo */
 #restaurar-aspiraciones {
   margin-top: 16px;
 }

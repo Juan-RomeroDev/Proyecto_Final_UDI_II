@@ -1,20 +1,20 @@
 <!doctype html>
 <html lang="es">
   <head>
-    <!-- INICIO BLOQUE 1  -->
-    <!-- charset UTF-8: sin esto no se ven las tildes ni la ñ. lang="es":
-         el lector de pantalla pronuncia en español. viewport: el celular usa su ancho real y las media queries se aplican bien. -->
+    <!-- =========================================================
+     INICIO BLOQUE 1
+     =========================================================  -->
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mi Proyecto Final UDI II</title>
-    <!-- Link hacia el archivo de estilo CSS -->
+    <!-- Link CSS -->
     <link rel="stylesheet" href="CSS/Esqueleto_Pintura.css" />
     <!-- Devicon 2.16.0 (cdnjs) - 20 iconos distintos, 40 usos.
          Su Función es que son los logos de lenguajes, herramientas y sistemas.
          Dónde los coloque es en la lista de Tecnologías y tarjetas de Proyectos.
          Los aplique como logos de C, Python, Visual Basic, HTML5, CSS3, JavaScript, PHP, Node.js, React, SQL Server, .NET Framework, Visual Studio,
          Visual Studio Code, Git, GitHub, Google Workspace, Jira, Markdown, Ubuntu y Windows 11.
-         Un detalle es que con colored el logo usa el color de su marca; sin ella toma el color del texto osea blanco y negro.
          Su Sitio Oficial: https://devicon.dev/ -->
     <link
       rel="stylesheet"
@@ -44,17 +44,13 @@
   </head>
   <!-- FIN BLOQUE 1 -->
   <body>
-    <!-- Estructura: header (menú) → main (9 secciones) → footer (contacto).
-         Ids: inicio, sobre-mi, tecnologias, idiomas, proyectos, cursos,
-         experiencia, aspiraciones, empresa-aplicada, contactame. -->
     <!-- header: barra de navegación  --------------------------------------------------------------------------------------------------------------------->
     <header>
-      <!-- BLOQUE 2: región header (abarca las 3 regiones; cierra con </header>, </main> y </footer>) -->
-      <!-- Menú: ul porque el orden no cambia el significado; cada li apunta
-           a un id del mismo documento. Los dos últimos son externos: target="_blank" con
-           rel="noopener" para que la página abierta no acceda a esta. -->
+      <!-- BLOQUE 2 -->
       <nav>
-        <!-- INICIO BLOQUE 3 -->
+        <!-- =========================================================
+             INICIO BLOQUE 3
+             =========================================================  -->
         <ul>
           <li><a href="#inicio">Inicio</a></li>
           <li><a href="#sobre-mi">Sobre mi</a></li>
@@ -89,17 +85,14 @@
       </nav>
     </header>
 
-    <!-- Un solo main: todo el contenido central. Cada section tiene su h2
-           y los h3 quedan adentro de la sección que les corresponde. -->
     <!-- main ----------------------------------------------------------------------------------------------------------------------------------------->
     <main>
       <!-- BLOQUE 2: región main -->
       <!-- Hero: primera plana ------------------------------------------------------------------------------------------------------------------------>
       <section class="hero" id="inicio">
-        <!-- INICIO BLOQUE 4 -->
-        <!-- Hero: único h1 de la página. Los dos botones son enlaces
-             internos (a href="#..."), no button: navegan a otra sección, no
-             ejecutan una acción. La foto lleva alt porque es contenido. -->
+        <!-- =========================================================
+             INICIO BLOQUE 4
+             =========================================================  -->
         <img src="IMG/MiCara_Header.jpg" alt="Retrato de Juan Pablo Romero" />
         <div class="hero-texto">
           <p class="hero-etiqueta">
@@ -117,9 +110,6 @@
 
       <!-- main - Sobre mi  -->
       <section id="sobre-mi">
-        <!-- Sobre mí: lo importante va en strong y no en otro h2, que
-             rompería la jerarquía. El CV baja con un enlace + download: el
-             archivo vive en Documentos/ y no depende del backend. -->
         <h2>Sobre mi</h2>
         <div class="caja-sobre-mi">
           <p>
@@ -151,9 +141,6 @@
       </section>
 
       <section id="tecnologias" class="fondo-claro">
-        <!-- Tecnologías: seis grupos, cada uno con su h3 y una ul, porque entre las tecnologías no hay orden.
-             El nombre de cada tecnología va siempre como texto; el icono
-             (CDN) es decorativo: si no carga, la lista se sigue leyendo. -->
         <h2>Tecnologías</h2>
 
         <div class="tecnologias-grid">
@@ -245,9 +232,6 @@
       </section>
       <!-- Idiomas ---------------------------------------------------------------------------------------------------->
       <section id="idiomas">
-        <!-- Idiomas: la bandera es un span vacío con clase de Flag Icons; el
-             dibujo lo pone el CSS, no una imagen. El nivel va en texto para
-             que se entienda aunque las banderas no carguen. -->
         <h2>Idiomas</h2>
         <div class="grid-cajas-Idiomas">
           <div class="caja-Idiomas">
@@ -269,9 +253,6 @@
       </section>
       <!-- Proyectos ------------------------------------------------------------------------------------------------>
       <section id="proyectos">
-        <!-- Proyectos: cada proyecto es un article porque se entiende solo.
-             figure + figcaption agrupan la captura y su pie; los enlaces al
-             repo abren en otra pestaña con rel="noopener". -->
         <h2>Proyectos</h2>
         <div class="grid-cajas-proyectos">
           <article class="caja-proyectos">
@@ -457,9 +438,6 @@
 
       <!-- Cursos ------------------------------------------------------------------------------------------------------------------------------------------------------------>
       <section id="cursos">
-        <!-- Cursos: mismo patrón que Proyectos (article + figure). La
-             institución y el año van como texto, sin tabla, porque cada
-             curso es una ficha y no un dato para comparar. -->
         <h2>Cursos Realizados</h2>
         <div class="grid-cajas-cursos">
           <article class="caja-cursos">
@@ -591,8 +569,6 @@
       </section>
 
       <section id="experiencia" class="fondo-claro">
-        <!-- Experiencia: un solo article. La empresa va en strong porque es
-             el dato que se busca primero; el período es texto. -->
         <h2>Experiencia Laboral</h2>
         <article class="caja-experiencia">
           <h3>Atención al Cliente y Gestión de Accesos</h3>
@@ -607,10 +583,9 @@
 
       <!-- Empresas y Puestos a los que Aspiro ----------------------------------------------------------------------------------------------------->
       <section id="aspiraciones">
-        <!-- INICIO BLOQUE 5 -->
-        <!-- Aspiraciones: el tbody está vacío a propósito, las filas las crea el JS. Los th llevan scope="col" y los dos primeros tienen
-             id para que el script cambie su texto y su flecha de orden.
-             El form no tiene action: el submit se frena con preventDefault. Los p vacíos (el resumen y el error) también los llena el script. -->
+        <!-- =========================================================
+             INICIO BLOQUE 5
+             =========================================================  -->
         <h2>Empresas y puestos a los que aspiro actualmente 2026</h2>
 
         <div class="controles-aspiraciones">
@@ -652,11 +627,10 @@
       <!-- FIN BLOQUE 5 -->
 
       <!--Empresa ------------------------------------------------------------------------------------------------------------------------------------------------>
-      <!-- INICIO BLOQUE 5 -->
+      <!--  =========================================================
+            INICIO BLOQUE 5
+            =========================================================  -->
       <section id="empresa-aplicada">
-        <!-- Empresa: tabla de dos columnas porque son datos comparables
-             (lo que pide / lo que aporto); con una lista no se leen en
-             paralelo. -->
         <h2>Empresa a la cual aplique mi CV: Sky Systems, Inc. (SkySys)</h2>
 
         <div class="empresa-info">
@@ -828,8 +802,6 @@
       <!-- BLOQUE 2: región footer -->
       <!-- Contacto + formulario ---------------------------------------------------------------------------------------------------------------------------------->
       <section id="contactame">
-        <!-- Contacto: el contacto va en footer porque es información de cierre-. address agrupa correo y
-             teléfono. el JS valida y frena el envío. Los span de error están vacíos y los llena el script. -->
         <div class="contacto-grid">
           <div class="contacto-texto">
             <h2>Contactame</h2>
@@ -856,9 +828,9 @@
             </div>
           </div>
 
-          <!-- Campos: cada label tiene for igual al id del input, y type="email" activa el teclado y la validación del navegador.
-               No hay required ni minlength a propósito: la validación y los tres avisos los maneja el JS para mostrarlos juntos. -->
-          <!-- INICIO BLOQUE 6 -->
+          <!-- =========================================================
+               INICIO BLOQUE 6
+               =========================================================  -->
           <form id="form-contacto">
             <label for="correo">Correo electrónico</label>
             <input
@@ -889,9 +861,7 @@
     </footer>
     <!-- FIN BLOQUE 6 -->
 
-    <!-- Link hacia el archivo de Ejecución de JavaScript -->
-    <!-- El script va al final del body: el navegador lee el documento de arriba hacia abajo, así que cuando corre ya existen todas las secciones y sus ids. 
-     Si estuviera en el head, getElementById devolvería null y la primera línea que use ese null cortaría el archivo: no habría tabla ni formulario. -->
+    <!-- Link JavaScript -->
     <script src="JS/Esqueleto_Se_Mueve.js"></script>
   </body>
 </html>
