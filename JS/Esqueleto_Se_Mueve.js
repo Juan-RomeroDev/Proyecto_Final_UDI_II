@@ -55,7 +55,7 @@ const cargarAspiraciones = () => {
 // Guarda qué columna y qué sentido de orden está elegido.
 const guardarOrden = () => {
   const orden = { columna: columna, ascendente: ascendente };
-  localStorage.setItem("orden-aspiraciones", JSON.stringify(orden));
+  localStorage.setItem("orden-aspiraciones", JSON.stringify(orden)); // Lo pasa a texto
 };
 
 // Recupera el orden de la última visita. Por defecto: Puesto A-Z.
@@ -228,6 +228,8 @@ formAspiracion.addEventListener("submit", (evento) => {
     return;
   }
 
+  // Agregar
+
   aspiraciones.push({ puesto: puesto, empresa: empresa });
   nuevoPuesto.value = "";
   nuevaEmpresa.value = "";
@@ -255,8 +257,10 @@ thEmpresa.addEventListener("click", () => {
 });
 
 // Vuelve a los tres puestos de ejemplo y los guarda.
+
+// Restaurar
 const restaurarAspiraciones = () => {
-  aspiraciones = [...aspiracionesIniciales];
+  aspiraciones = [...aspiracionesIniciales]; // Cambia el array
   errorAspiracion.textContent = "";
   guardarAspiraciones();
   dibujarAspiraciones();

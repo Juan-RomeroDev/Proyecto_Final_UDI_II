@@ -97,7 +97,7 @@ a:hover {
 
 img {
   max-width: 100%; /* la imagen nunca se pasa del ancho de su caja */
-  height: auto; /* mantiene la proporción al achicarse (clase 11) */
+  height: auto; /* mantiene la proporción al achicarse */
 }
 
 /* Todos los campos del sitio (contacto y aspiraciones) se ven igual: se
