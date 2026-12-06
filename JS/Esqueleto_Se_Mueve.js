@@ -26,7 +26,7 @@ const thEmpresa = document.getElementById("th-empresa");
 let columna = "puesto";
 let ascendente = true;
 
-// --- Persistencia (localStorage) ---
+// --- Guardar Datos en localStorage ---
 const guardarAspiraciones = () => {
   localStorage.setItem("aspiraciones", JSON.stringify(aspiraciones));
 };
@@ -83,7 +83,7 @@ const tituloColumna = (nombre, clave) => {
   return nombre + " ▼";
 };
 
-// --- Dibujo de la tabla ---
+// --- Dibujo de la tabla -- DOM ---
 const dibujarAspiraciones = () => {
   cuerpoAspiraciones.innerHTML = "";
 
@@ -104,12 +104,8 @@ const dibujarAspiraciones = () => {
   let visibles = 0;
 
   aspiraciones.forEach((aspiracion, indice) => {
-    const coincidePuesto = aspiracion.puesto
-      .toLowerCase()
-      .includes(textoBuscado);
-    const coincideEmpresa = aspiracion.empresa
-      .toLowerCase()
-      .includes(textoBuscado);
+    const coincidePuesto = aspiracion.puesto.toLowerCase().includes(textoBuscado);
+    const coincideEmpresa = aspiracion.empresa.toLowerCase().includes(textoBuscado);
 
     if (coincidePuesto === false && coincideEmpresa === false) {
       return;
@@ -143,13 +139,11 @@ const dibujarAspiraciones = () => {
 
   if (aspiraciones.length === 0) {
     const filaVacia = document.createElement("tr");
-    filaVacia.innerHTML =
-      "<td colspan='3'>Todavía no hay puestos cargados</td>";
+    filaVacia.innerHTML = "<td colspan='3'>Todavía no hay puestos cargados</td>";
     cuerpoAspiraciones.appendChild(filaVacia);
   } else if (visibles === 0) {
     const filaVacia = document.createElement("tr");
-    filaVacia.innerHTML =
-      "<td colspan='3'>No hay coincidencias con la búsqueda</td>";
+    filaVacia.innerHTML = "<td colspan='3'>No hay coincidencias con la búsqueda</td>";
     cuerpoAspiraciones.appendChild(filaVacia);
   }
 
@@ -162,7 +156,7 @@ const dibujarAspiraciones = () => {
     "Mostrando " + visibles + " de " + aspiraciones.length + " " + sustantivo;
 };
 
-// --- Orden por columna ---
+// --- Ordenar por columna ---
 const ordenarPor = (nuevaColumna) => {
   if (columna === nuevaColumna) {
     ascendente = !ascendente;
@@ -179,10 +173,8 @@ const existeAspiracion = (puesto, empresa) => {
   let existe = false;
 
   aspiraciones.forEach((aspiracion) => {
-    const mismoPuesto =
-      aspiracion.puesto.toLowerCase() === puesto.toLowerCase();
-    const mismaEmpresa =
-      aspiracion.empresa.toLowerCase() === empresa.toLowerCase();
+    const mismoPuesto = aspiracion.puesto.toLowerCase() === puesto.toLowerCase();
+    const mismaEmpresa = aspiracion.empresa.toLowerCase() === empresa.toLowerCase();
 
     if (mismoPuesto === true && mismaEmpresa === true) {
       existe = true;
@@ -297,11 +289,7 @@ formulario.addEventListener("submit", (evento) => {
   }
 
   if (mensaje.value.trim().length < 3) {
-    marcarError(
-      mensaje,
-      errorMensaje,
-      "Escribí un mensaje de al menos 3 letras",
-    );
+    marcarError(mensaje, errorMensaje, "Escribí un mensaje de al menos 3 letras");
     hayErrores = true;
     if (primerCampoConError === null) {
       primerCampoConError = mensaje;

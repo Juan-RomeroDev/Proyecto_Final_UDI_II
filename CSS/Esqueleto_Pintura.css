@@ -105,7 +105,7 @@ textarea {
   background-color: var(--fondo-principal);
   color: var(--texto-principal);
   border: 1px solid var(--borde);
-  border-radius: 8px;
+  border-radius: var(--radio);
   font-family: var(--fuente);
   font-size: 1rem;
 }
@@ -288,14 +288,15 @@ footer section {
     #0c0a15 100%
   );
   border: 1px solid var(--borde);
-  border-radius: 8px;
+  border-radius: var(--radio);
   padding: 20px;
 }
 
 .caja-Idiomas:hover,
 .caja-proyectos:hover,
 .caja-cursos:hover,
-.caja-experiencia:hover {
+.caja-experiencia:hover 
+{
   border-color: var(--acento-hover);
 }
 
@@ -464,7 +465,7 @@ footer section {
 
 
 .caja-cursos .Logo-Workshop {
-  border-radius: 12px;
+  border-radius: var(--radio);
 }
 
 
@@ -533,7 +534,7 @@ footer section {
 
 .empresa-info img {
   width: 140px;
-  border-radius: 8px;
+  border-radius: var(--radio);
 }
 
 .empresa-info div {
