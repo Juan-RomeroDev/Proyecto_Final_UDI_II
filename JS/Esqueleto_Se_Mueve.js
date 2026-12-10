@@ -83,7 +83,7 @@ const tituloColumna = (nombre, clave) => {
   return nombre + " ▼";
 };
 
-// --- Dibujo de la tabla -- DOM ---
+// --- Dibujo de la tabla -- Dibujar el DOM ---
 const dibujarAspiraciones = () => {
   cuerpoAspiraciones.innerHTML = "";
 
@@ -100,10 +100,12 @@ const dibujarAspiraciones = () => {
   thPuesto.textContent = tituloColumna("Puesto", "puesto");
   thEmpresa.textContent = tituloColumna("Empresa", "empresa");
 
+  // --- Buscar: lee el texto escrito y lo prepara ---
   const textoBuscado = buscadorAspiraciones.value.trim().toLowerCase();
   let visibles = 0;
 
   aspiraciones.forEach((aspiracion, indice) => {
+    // --- Buscar: compara contra puesto y empresa ---
     const coincidePuesto = aspiracion.puesto.toLowerCase().includes(textoBuscado);
     const coincideEmpresa = aspiracion.empresa.toLowerCase().includes(textoBuscado);
 
@@ -168,7 +170,7 @@ const ordenarPor = (nuevaColumna) => {
   dibujarAspiraciones();
 };
 
-// --- Alta y eventos de la tabla ---
+// --- Agregar existeAspiracion ---
 const existeAspiracion = (puesto, empresa) => {
   let existe = false;
 
@@ -184,6 +186,7 @@ const existeAspiracion = (puesto, empresa) => {
   return existe;
 };
 
+// -- Agregar un puesto submit ---
 formAspiracion.addEventListener("submit", (evento) => {
   evento.preventDefault();
 
@@ -215,8 +218,10 @@ const limpiarAvisoAlta = () => {
 nuevoPuesto.addEventListener("input", limpiarAvisoAlta);
 nuevaEmpresa.addEventListener("input", limpiarAvisoAlta);
 
+// --- Buscar ---
 buscadorAspiraciones.addEventListener("input", dibujarAspiraciones);
 
+// -- Ordenar por columna --
 thPuesto.addEventListener("click", () => {
   ordenarPor("puesto");
 });
