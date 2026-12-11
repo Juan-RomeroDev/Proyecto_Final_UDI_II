@@ -105,7 +105,7 @@ const dibujarAspiraciones = () => {
   let visibles = 0;
 
   aspiraciones.forEach((aspiracion, indice) => {
-    // --- Buscar: compara contra puesto y empresa ---
+    // --- Buscar: Pregunta si un texto contiene a otro ---
     const coincidePuesto = aspiracion.puesto.toLowerCase().includes(textoBuscado);
     const coincideEmpresa = aspiracion.empresa.toLowerCase().includes(textoBuscado);
 
